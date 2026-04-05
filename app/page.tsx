@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import NavBar from './components/NavBar'
 
 const TRUSTED_BRANDS = [
   'BBC', 'Deloitte', 'PwC', 'Accenture',
@@ -54,36 +55,7 @@ export default function Home() {
   return (
     <>
       {/* ── NAV ─────────────────────────────────────────────── */}
-      <nav className="nav">
-        <div className="nav-inner">
-          <div className="nav-left">
-            <a href="/" className="nav-name">Andy O&apos;Sullivan</a>
-            <a
-              href="https://www.confidentyou.training"
-              className="nav-cy"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Confident You Training
-            </a>
-          </div>
-
-          <ul className="nav-links">
-            <li><a href="#story" className="nav-link">My Story</a></li>
-            <li><a href="#expertise" className="nav-link">Expertise</a></li>
-            <li><a href="#testimonials" className="nav-link">Reviews</a></li>
-            <li><a href="#contact" className="nav-link">Contact</a></li>
-            <li>
-              <a
-                href="https://www.confidentyou.training/public-speaking-confidence-consultation"
-                className="nav-cta"
-              >
-                Book a Call
-              </a>
-            </li>
-          </ul>
-        </div>
-      </nav>
+      <NavBar />
 
       {/* ── HERO ────────────────────────────────────────────── */}
       <section className="hero">
