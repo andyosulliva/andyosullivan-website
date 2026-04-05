@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --navy: #0D1F3C;
+  --navy-deep: #091528;
+  --navy-mid: #162847;
+  --gold: #C9933A;
+  --gold-light: #D9A84E;
+  --white: #FFFFFF;
+  --off-white: #F7F8FA;
+  --text: #0D1F3C;
+  --text-mid: #4A5568;
+  --text-light: #718096;
+  --border: #E2E8F0;
+  --font: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font);
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ── Responsive overrides ─────────────────────────────────────────── */
+
+/* Tablet: hide nav links, stack hero */
+@media (max-width: 1024px) {
+  nav ul { display: none; }
+}
+
+@media (max-width: 768px) {
+  /* Hero: single column */
+  .hero-inner-grid {
+    grid-template-columns: 1fr !important;
+    gap: 2.5rem !important;
+    padding: 4rem 1.5rem 3rem !important;
+  }
+  .hero-image-wrap {
+    justify-content: center !important;
+  }
+  .hero-h1 {
+    text-align: center;
+  }
+  .hero-eyebrow {
+    justify-content: center;
+  }
+
+  /* Two-column grids → single column */
+  .story-grid,
+  .contact-grid {
+    grid-template-columns: 1fr !important;
+    gap: 2.5rem !important;
+  }
+
+  /* Three-column grids → single column */
+  .problems-grid,
+  .expertise-grid,
+  .blog-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Section padding */
+  .section-pad {
+    padding: 4rem 1.5rem !important;
+  }
+
+  /* Footer stack */
+  .footer-inner {
+    flex-direction: column !important;
+  }
+}
+
+/* Focus-visible for keyboard nav */
+:focus-visible {
+  outline: 2px solid #C9933A;
+  outline-offset: 3px;
+}
+
+/* Cursor pointer on all interactive elements */
+a, button { cursor: pointer; }
